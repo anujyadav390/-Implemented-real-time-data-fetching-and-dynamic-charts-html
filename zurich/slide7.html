@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style/bootstrap.min.css">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body class="--grey-bg position-relative">
+    <header>
+        <div class="navbar bg-light p-3">
+            <img src="images/zurich-logo.png" alt="">
+        </div>
+    </header>
+    <section id="main" class="main">
+        <div class="container-fluid px-0">
+            <div class="custom-grid">
+                <!-- sidebar -->
+                <div class="main_sidebar  --primary-bg">
+                    <div class="side-bar">
+                        <div class="sidebar-header pt-2">
+                            <div class="px-4">
+                                <p class="text-light">MENU</p>
+                            </div>
+                            <div class="sidebar-content pt-3">
+                                <div class="sidebar-sub-content d-flex justify-content-between px-4 py-2">
+                                    <div class="d-grid align-items-center">
+                                        <img src="images/dash.png" alt="" class="w-100">
+                                        <div class="ellipsis w-100 ps-3 pe-1">
+                                            <span class="text-light">METRIC CONFIRURATION</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sidebar-content">
+                                <div class="sidebar-sub-content d-flex justify-content-between px-4 py-2">
+                                    <div class="d-grid align-items-center">
+                                        <img src="images/bands-icon.png" alt="" class="w-100">
+                                        <div class="ellipsis w-100 ps-3 pe-1">
+                                            <span class="text-light">BANDS</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="sidebar-content">
+                                <div class="sidebar-sub-content d-flex justify-content-between px-4 py-2">
+                                    <div class="d-grid align-items-center">
+                                        <img src="images/admin-view.png" alt="" class="w-100">
+                                        <div class="ellipsis w-100 ps-3 pe-1">
+                                            <span class="text-light">QUIZ</span>
+                                        </div>
+                                        <div class="arrow-icon w-100 d-flex align-items-center justify-content-end">    
+                                            <img src="images/32213.png" alt="" class="w-75">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- end-sidebar -->
+
+                <!-- body-content -->
+                <div class="content container-fluid">
+                    <div class="text-center text-lg-start pt-4 pb-3 ">
+                        <!-- heading -->
+                        <div class="text-center mb-4">
+                            <span class="h1 --primary-text border-bottom border-3 pb-2 border-primary ">Quiz Configuration</span>
+                        </div>
+                        <!-- end-heading -->
+                    </div>
+                    <div class="row custom-table d-flex justify-content-center">
+                        <div class="col-12 col-xl-6">
+                            <div class="p-3  mb-3 bg-light">
+                                <div class="title">
+                                    <h5>Questions:</h5>
+                                </div>
+                                <div class="mb-2">
+                                    <label>Question</label>
+                                    <input type="text" class="form-control" value="Health Insurance is Related to?">
+                                </div>
+                                <div class="mb-2 d-flex align-items-center justify-content-between">
+                                    <div class="pr-2 w-50 me-3">
+                                        <label>Start Time</label>
+                                        <input type="text" class="form-control" placeholder="20 Sep 2022">
+                                    </div>
+                                    <div class="w-50">
+                                        <label>End Time</label>
+                                        <input type="text" class="form-control" placeholder="24 Sep 2022">
+                                    </div>
+                                </div>
+                                <div class=" my-3">
+                                    <div class="title">
+                                        <h5>Answers:</h5>
+                                    </div>
+                                    <div class="mb-2 d-flex align-items-center justify-content-between">
+                                        <div class="pr-2 d-flex align-items-center w-50">
+                                            <div class="pe-3">
+                                                <input type="radio" >
+                                            </div>
+                                            <p class="mb-0 me-2 white-space-nowrap">Option 1</p>
+                                            <input type="text" class="form-control" placeholder="Health">
+                                            
+                                        </div>
+                                        <div class="pr-2 d-flex align-items-center w-50">
+                                            <div class="px-3">
+                                                <input type="radio" >
+                                            </div>
+                                            <p class="mb-0 me-2 white-space-nowrap">Option 2</p>
+                                            <input type="text" class="form-control" placeholder="Vehicle">
+                                        </div>
+                                    </div>
+                                    <div class="mb-2 d-flex align-items-center justify-content-between">
+                                        <div class="pr-2 d-flex align-items-center w-50">
+                                            <div class="pe-3">
+                                                <input type="radio" >
+                                            </div>
+                                            <p class="mb-0 me-2 white-space-nowrap">Option 3</p>
+                                            <input type="text" class="form-control" placeholder="Accident">
+                                        </div>
+                                        <div class="pr-2 d-flex align-items-center w-50 ">
+                                            <div class="px-3">
+                                                <input type="radio" >
+                                            </div>
+                                            <p class="mb-0 me-2 white-space-nowrap">Option 4</p>
+                                            <input type="text" class="form-control" placeholder="Home">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between">
+                                    <div class="d-flex align-items-center w-25">
+                                        <label class="pe-2 white-space-nowrap">Score :</label>
+                                        <input type="text" class="form-control" value="50" >
+                                    </div>
+                                </div>
+                                <div class=" d-flex align-items-center justify-content-center py-3">
+                                    <div><button type="button" class="btn btn-primary me-3 py-1 px-3">Cancel</button></div>
+                                    <div><button type="button" class="btn btn-primary py-1 px-4">Save</button></div>
+                                </div>
+                                
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+                <!-- end-body-content -->
+            </div>
+        </div>
+    </section>
+    <div class="bg-shape position-absolute bottom-0 opacity-50">
+        <div class="text-center pt-5">
+            <img src="images/bg-shape.png" alt="BG-SHAPE" width="200PX">
+       </div>
+    </div>
+</body>
+</html>
